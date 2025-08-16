@@ -1,0 +1,28 @@
+{
+    "portfolio": [
+        {
+            "cover": "js-simple-calculator.png",
+            "title": "Calculator",
+            "description": "HTML5, CSS3, JavaScript",
+            "url": "https://sirk-simple-calculator.netlify.app/"
+        },
+        {
+            "cover": "react-drum-machine.png",
+            "title": "Drum Machine",
+            "description": "React, SASS, Bootstrap",
+            "url": "https://sirk-react-drum-machine.netlify.app/"
+        },
+        {
+            "cover": "react-tetris-game.png",
+            "title": "Tetris",
+            "description": "React",
+            "url": "https://sirk-tetris-game.netlify.app/"
+        },
+        {
+            "cover": "toku-hub-chatapp.png",
+            "title": "TokuHub ChatApp",
+            "description": "MERN Stack, Socket.io, DaisyUI, TailwindCSS, JWT",
+            "url": "https://toku-hub-chatapp.onrender.com/login"
+        }
+    ]
+}
